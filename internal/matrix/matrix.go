@@ -96,7 +96,7 @@ func (m *Matrix) Closest() (int, int, float64) {
 	bestD := m.Data[0][1]
 	for i := 0; i < n; i++ {
 		for j := i + 1; j < n; j++ {
-			if m.Data[i][j] > bestD {
+			if m.Data[i][j] < bestD {
 				bestD = m.Data[i][j]
 				bestI, bestJ = i, j
 			}
